@@ -5,7 +5,7 @@
 <title>LLC Lab'</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Lexend:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Caveat:wght@500;600&amp;family=Lexend:wght@400;500;600;700&amp;display=swap">
 <style>
 body{margin:0;background:#060a14}
 *{box-sizing:border-box}
@@ -305,6 +305,128 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#2a3a5e #060a14
 .de-t1{left:110px;top:150px}.de-t2{left:560px;top:300px;animation-delay:-3s}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 
+/* Lexi */
+.lxw{background:#f7fafd;color:#22324f;font-family:Manrope,sans-serif}
+.lxw .chrome{background:#e9eff7;border-bottom:1px solid #dce7f2}
+.lxw .uri{background:#fff;color:#5a6a86}
+.lx-head{display:flex;align-items:center;gap:38px;padding:0 44px;height:56px;border-bottom:1px solid #dce7f2;background:#fbfdff}
+.lx-logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:25px;color:#0f3b82}
+.lx-logo em{font-style:normal;color:#14b8a6}
+.lx-tabs{display:flex;gap:28px;font-size:15px;color:#5a6a86;height:100%;align-items:stretch}
+.lx-tabs span{display:flex;align-items:center}
+.lx-tabs .on{color:#0f3b82;font-weight:700;box-shadow:inset 0 -3px 0 #14b8a6}
+.lx-body{padding:18px 44px}
+.lx-tt{display:flex;align-items:center;gap:14px}
+.lx-tt h4{margin:0;font-size:36px;font-weight:800;color:#0f3b82;letter-spacing:-.01em}
+.lx-badge{display:inline-flex;align-items:center;gap:7px;padding:4px 11px;border-radius:999px;background:#e3f5ec;color:#0f3b82;font-size:12px;font-weight:800}
+.lx-badge i{width:7px;height:7px;border-radius:50%;background:#1f9d5c}
+.lx-seg{display:inline-flex;gap:4px;margin-top:12px;padding:4px;border-radius:12px;background:#eaf1f9;font-size:14px;color:#5a6a86}
+.lx-seg span{display:flex;align-items:center;gap:7px;padding:7px 14px;border-radius:9px}
+.lx-seg .on{background:#fff;color:#0f3b82;font-weight:800;box-shadow:0 1px 3px rgba(15,59,130,.12)}
+.lx-panel{margin-top:14px;width:640px;background:#fff;border:1px solid #dce7f2;border-radius:18px;padding:16px 0 18px;display:flex;flex-direction:column;align-items:center;gap:10px;box-shadow:0 8px 24px -16px rgba(15,59,130,.3)}
+.lx-cnt{height:18px;overflow:hidden;font-size:13px;color:#5a6a86}
+.lx-cnt span{display:block;height:18px;line-height:18px;animation:lxCnt 7s steps(1) infinite}
+@keyframes lxCnt{0%,65%{transform:translateY(0)}66%,100%{transform:translateY(-18px)}}
+.lx-bar{width:420px;height:6px;border-radius:4px;background:#e3ebf5;overflow:hidden}
+.lx-bar i{display:block;height:100%;width:100%;background:#14b8a6;transform-origin:left;animation:lxBar 7s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes lxBar{0%,62%{transform:scaleX(.3)}70%,100%{transform:scaleX(.4)}}
+.lx-stage{perspective:900px}
+.lx-card{position:relative;width:420px;height:138px;animation:lxOut 7s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes lxOut{0%,64%{transform:none;opacity:1}70%{transform:translateX(-70px) rotate(-4deg);opacity:0}71%{transform:translateX(70px);opacity:0}80%,100%{transform:none;opacity:1}}
+.lx-in{position:absolute;inset:0;transform-style:preserve-3d;animation:lxFlip 7s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes lxFlip{0%,20%{transform:rotateY(0)}30%,70.5%{transform:rotateY(180deg)}71%,100%{transform:rotateY(0)}}
+.lx-face{position:absolute;inset:0;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1.5px solid #9ad7c4;background:#e8f5ee}
+.lx-face small{font-size:11px;font-weight:800;letter-spacing:.12em;color:#5a6a86}
+.lx-face b{font-size:32px;font-weight:800;color:#0f3b82}
+.lx-back{transform:rotateY(180deg);background:#eef6fc;border-color:#b9d3ef}
+.lx-btns{display:flex;gap:10px;align-items:center}
+.lx-btn{display:flex;align-items:center;gap:7px;padding:8px 16px;border-radius:10px;font-size:14px;font-weight:800}
+.lx-re{background:#fff0ee;color:#d9533f;border:1px solid #f6c3bb}
+.lx-ok{background:#e3f4f1;color:#0b8a7c;border:1px solid #a7d8cf;animation:lxOk 7s ease infinite}
+@keyframes lxOk{0%,55%{background:#e3f4f1;color:#0b8a7c;transform:none}58%{transform:scale(.93)}60%,68%{background:#0b8a7c;color:#fff;transform:none}72%,100%{background:#e3f4f1;color:#0b8a7c}}
+
+/* CorrigePro */
+.cgw{background:#f0f2f6;color:#1a2236;font-family:Manrope,sans-serif}
+.cgw .chrome{background:#141b33;color:#8d97b5;font-size:13px}
+.cg-app{display:grid;grid-template-columns:58px minmax(0,1fr);height:598px}
+.cg-side{background:#1a2440;display:flex;flex-direction:column;align-items:center;gap:14px;padding-top:14px}
+.cg-side i{width:22px;height:22px;border-radius:6px;background:rgba(185,194,220,.22)}
+.cg-side i.on{width:36px;height:36px;border-radius:10px;background:#3b5bdb}
+.cg-top{height:52px;background:linear-gradient(110deg,#0f1b4d 0%,#1e3a8a 35%,#3b5bdb 65%,#7c3aed 100%);color:#fff;display:flex;align-items:center;gap:14px;padding:0 16px}
+.cg-back{padding:5px 12px;border-radius:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);font-size:12.5px;font-weight:700}
+.cg-tl b{display:block;font-family:Georgia,serif;font-size:16px}
+.cg-tl small{font-size:11.5px;opacity:.75}
+.cg-stu{margin-left:auto;margin-right:150px;display:flex;align-items:center;gap:10px;padding:5px 12px 5px 6px;border-radius:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);font-size:13px;font-weight:800}
+.cg-stu span{width:24px;height:24px;border-radius:50%;background:#dbe4ff;color:#3b5bdb;display:grid;place-items:center;font-size:10px}
+.cg-tools{height:44px;background:#fff;border-bottom:1px solid #e2e5ec;display:flex;align-items:center;gap:12px;padding:0 16px}
+.cg-tools i{width:26px;height:26px;border-radius:7px;background:#eef0f5}
+.cg-tools i.on{background:#e3e9fd;box-shadow:inset 0 0 0 1.5px #3b5bdb}
+.cg-tools b{width:16px;height:16px;border-radius:50%}
+.cg-main{display:grid;grid-template-columns:minmax(0,1fr) 360px;height:502px}
+.cg-desk{background:#e4e7ee;padding:16px 20px 0 30px;overflow:hidden}
+.cg-paper{position:relative;height:100%;background:#fdfdfb;box-shadow:0 4px 14px rgba(0,0,0,.1);padding:18px 24px 0 78px;background-image:linear-gradient(90deg,transparent 60px,rgba(220,60,90,.45) 60px,rgba(220,60,90,.45) 62px,transparent 62px),repeating-linear-gradient(180deg,transparent 0 39px,rgba(70,110,200,.28) 39px 40px);background-position:0 0,0 92px;font-family:Caveat,cursive;color:#1d3a8a;font-size:25px;line-height:40px}
+.cg-hd{display:flex;justify-content:space-between;font-size:24px;line-height:30px;padding-right:30px}
+.cg-ttl{text-align:center;font-size:30px;line-height:44px;margin-bottom:0}
+.cg-l{position:relative;white-space:nowrap}
+.cg-x{position:absolute;left:-52px;top:0;color:#e03131;font-family:Manrope,sans-serif;font-weight:800;font-size:22px;opacity:0;animation:cgX 9s ease infinite}
+@keyframes cgX{0%,22%{opacity:0;transform:scale(.4)}25%,92%{opacity:1;transform:none}96%,100%{opacity:0}}
+.cg-err{position:relative;display:inline-block}
+.cg-wave{position:absolute;left:0;bottom:2px;width:100%;height:8px;overflow:visible}
+.cg-wave path{fill:none;stroke:#e03131;stroke-width:2.2;stroke-dasharray:140;stroke-dashoffset:140;animation:cgWave 9s ease infinite}
+@keyframes cgWave{0%,10%{stroke-dashoffset:140}22%,92%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:140;opacity:0}}
+.cg-fix{position:absolute;left:4px;bottom:28px;font-size:21px;color:#e03131;white-space:nowrap;opacity:0;animation:cgFix 9s ease infinite}
+@keyframes cgFix{0%,24%{opacity:0;transform:translateY(4px)}28%,92%{opacity:1;transform:none}96%,100%{opacity:0}}
+.cg-hl{position:relative;display:inline-block}
+.cg-hl::before{content:"";position:absolute;left:-3px;right:-3px;top:9px;bottom:6px;background:rgba(250,204,21,.45);border-radius:3px;transform:scaleX(0);transform-origin:left;z-index:-1;animation:cgHl 9s ease infinite}
+@keyframes cgHl{0%,38%{transform:scaleX(0)}46%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}
+.cg-stamp{position:absolute;right:26px;top:56px;padding:2px 14px;border:2.5px solid #16a34a;border-radius:10px;color:#16a34a;font-size:26px;font-weight:600;transform:rotate(-6deg) scale(0);opacity:0;animation:cgStamp 9s cubic-bezier(.34,1.56,.64,1) infinite}
+@keyframes cgStamp{0%,56%{transform:rotate(-6deg) scale(1.6);opacity:0}60%,92%{transform:rotate(-6deg) scale(1);opacity:1}96%,100%{opacity:0}}
+.cg-grid{background:#fff;border-left:1px solid #e2e5ec;padding:0 16px}
+.cg-score{display:flex;align-items:center;gap:14px;height:66px;border-bottom:1px solid #eef0f5}
+.cg-num{height:40px;overflow:hidden;font-family:Georgia,serif;font-weight:700;font-size:34px;line-height:40px;color:#d97706}
+.cg-num span{display:block;height:40px;animation:cgNum 9s steps(1) infinite}
+@keyframes cgNum{0%,16%{transform:translateY(0)}17%,40%{transform:translateY(-40px)}41%,62%{transform:translateY(-80px)}63%,94%{transform:translateY(-120px)}95%,100%{transform:translateY(0)}}
+.cg-score small{font-size:13px;color:#7a849c}
+.cg-sec{margin:12px 0 8px;font-size:10.5px;font-weight:800;letter-spacing:.12em;color:#7a849c}
+.cg-cr{border:1px solid #e2e5ec;border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.cg-cr b{display:flex;justify-content:space-between;font-size:13px}
+.cg-cr b em{font-style:normal;color:#7a849c;font-weight:600}
+.cg-cr small{display:block;font-size:11px;color:#7a849c;margin-top:1px}
+.cg-pts{display:flex;gap:5px;margin-top:8px}
+.cg-pts span{min-width:30px;height:26px;padding:0 4px;border-radius:7px;border:1px solid #e2e5ec;display:grid;place-items:center;font-size:11.5px;font-weight:700;color:#3a4256}
+.cg-pts .s1{animation:cgS1 9s steps(1) infinite}.cg-pts .s2{animation:cgS2 9s steps(1) infinite}.cg-pts .s3{animation:cgS3 9s steps(1) infinite}
+@keyframes cgS1{0%,16%{background:#fff;color:#3a4256;border-color:#e2e5ec}17%,94%{background:#3b5bdb;color:#fff;border-color:#3b5bdb}95%,100%{background:#fff;color:#3a4256;border-color:#e2e5ec}}
+@keyframes cgS2{0%,40%{background:#fff;color:#3a4256;border-color:#e2e5ec}41%,94%{background:#3b5bdb;color:#fff;border-color:#3b5bdb}95%,100%{background:#fff;color:#3a4256;border-color:#e2e5ec}}
+@keyframes cgS3{0%,62%{background:#fff;color:#3a4256;border-color:#e2e5ec}63%,94%{background:#3b5bdb;color:#fff;border-color:#3b5bdb}95%,100%{background:#fff;color:#3a4256;border-color:#e2e5ec}}
+.cg-cr.c1{animation:cgC1 9s steps(1) infinite}.cg-cr.c2{animation:cgC2 9s steps(1) infinite}.cg-cr.c3{animation:cgC3 9s steps(1) infinite}
+@keyframes cgC1{0%,16%{border-color:#e2e5ec;background:#fff}17%,94%{border-color:#9fd8c3;background:#f3fbf8}95%,100%{border-color:#e2e5ec;background:#fff}}
+@keyframes cgC2{0%,40%{border-color:#e2e5ec;background:#fff}41%,94%{border-color:#9fd8c3;background:#f3fbf8}95%,100%{border-color:#e2e5ec;background:#fff}}
+@keyframes cgC3{0%,62%{border-color:#e2e5ec;background:#fff}63%,94%{border-color:#9fd8c3;background:#f3fbf8}95%,100%{border-color:#e2e5ec;background:#fff}}
+
+/* skills accordion */
+:root{interpolate-size:allow-keywords}
+.skd{border-bottom:1px solid var(--line)}
+.skd > summary{list-style:none;cursor:pointer;border-bottom:0}
+.skd > summary::-webkit-details-marker{display:none}
+.skd > summary::marker{content:""}
+.skd > summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.skd{transition:background .5s}
+.skd[open]{background:rgba(59,127,232,.07)}
+.skd[open] > summary{padding-left:28px}
+.skd[open] .sk-ic{transform:rotate(45deg);color:var(--accent)}
+.skd::details-content{block-size:0;overflow:clip;transition:block-size .55s cubic-bezier(.19,1,.22,1),content-visibility .55s allow-discrete}
+.skd[open]::details-content{block-size:auto}
+.sk-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) 44px;gap:28px;padding:6px 12px 36px 130px}
+.sk-body p{margin:0;color:var(--muted);font-size:16px;line-height:1.65;max-width:520px}
+.sk-body p strong{color:var(--ink);font-weight:600}
+.sk-proj{display:flex;flex-direction:column;gap:10px}
+.sk-proj .mono{color:var(--accent);font-size:11.5px}
+.sk-links{display:flex;flex-wrap:wrap;gap:8px}
+.sk-links a{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:10px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font-size:14px;font-weight:600;transition:border-color .25s,background .25s}
+.sk-links a:hover{border-color:var(--accent);background:rgba(59,127,232,.1)}
+.sk-links a svg{opacity:.6}
+.sk-links span{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:10px;border:1px dashed rgba(245,181,74,.45);color:var(--amber);font-size:14px;font-weight:600}
+
 /* wide cards */
 .wide{grid-column:span 12;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
 .wide .card-body{padding:48px 48px 44px;justify-content:center}
@@ -452,7 +574,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#2a3a5e #060a14
 .tags{display:flex;flex-wrap:wrap;gap:8px}
 .tag{padding:6px 12px;border:1px solid var(--line2);border-radius:999px;font-size:13.5px;color:var(--muted)}
 .sk-ic{color:var(--muted);transition:transform .5s cubic-bezier(.19,1,.22,1),color .3s}
-.sk:hover .sk-ic{transform:rotate(90deg);color:var(--accent)}
+.sk:hover .sk-ic{color:var(--accent)}
 
 .outro{padding:160px 0 0;text-align:center}
 .outro h2{margin:18px auto 0;font-size:clamp(56px,7vw,100px);max-width:980px}
@@ -483,6 +605,10 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#2a3a5e #060a14
 .wide .lm-vis{order:-1;border-left:0;border-bottom:1px solid var(--line);min-height:560px}
 .wide.flip .tvis{border-right:0;border-bottom:1px dashed var(--line2);min-height:280px}
 .wide .card-body{padding:28px 24px 28px}
+.sk{grid-template-columns:50px minmax(0,1fr) 24px}
+.sk .tags{grid-column:2 / 4;grid-row:2}
+.sk .sk-ic{grid-column:3;grid-row:1}
+.sk-body{grid-template-columns:minmax(0,1fr);gap:18px;padding:4px 20px 28px 20px}
 .wide .card-name{font-size:60px}
 .lm-chip{display:none}
 .links a:not(.pill){display:none}
@@ -491,7 +617,6 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#2a3a5e #060a14
 .principles{grid-template-columns:minmax(0,1fr)}
 .sk{grid-template-columns:50px minmax(0,1fr);gap:14px 18px}
 .sk .tags{grid-column:2}
-.sk-ic{display:none}
 .card-name{font-size:38px}
 .vis{height:270px}
 .win{left:18px;top:22px;transform:scale(.5)}
@@ -529,7 +654,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#2a3a5e #060a14
 <div class="wrap">
 <div class="hero-grid">
 <div>
-<div class="status mono fade" style="animation-delay: .05s"><span class="dot"></span>Laboratoire ouvert — 7 projets en ligne</div>
+<div class="status mono fade" style="animation-delay: .05s"><span class="dot"></span>Laboratoire ouvert — 9 projets en ligne</div>
 <h1 class="title disp" aria-label="LLC Lab'">
 <span class="row row1"><span class="ch">L</span><span class="ch">L</span><span class="ch">C</span></span>
 <span class="row row2 outline"><span class="lab"><span class="ch">L</span><span class="ch">A</span><span class="ch">B</span><span class="sweep" aria-hidden="true"><span>L</span><span>A</span><span>B</span></span><span class="beam"></span></span><span class="ch tick">'</span></span>
@@ -553,9 +678,9 @@ pour faire classe autrement.</p>
 <div class="ln" style="animation-delay: 1.2s"><span>&gt; fondateur</span><b>Lucas · prof d'espagnol</b></div>
 <div class="ln" style="animation-delay: 1.4s"><span>&gt; langues</span><b>español · français</b></div>
 <div class="ln" style="animation-delay: 1.6s"><span>&gt; déploiement</span><b>GitHub Pages · Vercel</b></div>
-<div class="ln" style="animation-delay: 1.8s"><span>&gt; projets</span><b class="ok">7 / 7 en ligne</b></div>
+<div class="ln" style="animation-delay: 1.8s"><span>&gt; projets</span><b class="ok">9 / 9 en ligne</b></div>
 <div class="meter"><i></i></div>
-<div class="ln" style="animation-delay: 2.6s; margin-top: 10px"><span>&gt; à venir <span class="caret"></span></span><b>1 projet en préparation</b></div>
+<div class="ln" style="animation-delay: 2.6s; margin-top: 10px"><span>&gt; à venir <span class="caret"></span></span><b>2 projets en préparation</b></div>
 </div>
 </div>
 </div>
@@ -564,8 +689,8 @@ pour faire classe autrement.</p>
 
 <div class="band" aria-hidden="true">
 <div class="band-track">
-<div class="band-item"><span>ClassPro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Oralísimo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>La aula 1 en casa</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Conju</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Focus</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Déclic</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Lumo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg></div>
-<div class="band-item"><span>ClassPro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Oralísimo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>La aula 1 en casa</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Conju</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Focus</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Déclic</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Lumo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg></div>
+<div class="band-item"><span>ClassPro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Oralísimo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>La aula 1 en casa</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Conju</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Focus</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Déclic</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Lumo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Lexi</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>CorrigePro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg></div>
+<div class="band-item"><span>ClassPro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Oralísimo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>La aula 1 en casa</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Conju</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Focus</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Déclic</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Lumo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Lexi</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>CorrigePro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg></div>
 </div>
 </div>
 
@@ -573,7 +698,7 @@ pour faire classe autrement.</p>
 <div class="wrap">
 <div class="sec-head rv">
 <div>
-<div class="mono label">Index — 07 projets</div>
+<div class="mono label">Index — 09 projets</div>
 <h2 class="sec-title disp">Les projets</h2>
 </div>
 <p class="sec-note">Chaque outil est né d'un besoin concret en classe. Tous sont en ligne et utilisables dès maintenant.</p>
@@ -893,12 +1018,86 @@ Pincha un tema
 </div>
 </a>
 
+
+<a class="card s5 rv" href="https://lucaslecoadoupro.github.io/lexi/#/" target="_blank" rel="noopener">
+<div class="vis" aria-hidden="true">
+<div class="win lxw">
+<div class="chrome"><span class="lts"><i></i><i></i><i></i></span><span class="uri">lucaslecoadoupro.github.io/lexi</span></div>
+<div class="lx-head">
+<span class="lx-logo"><svg width="34" height="30" viewBox="0 0 34 30"><rect x="1" y="7" width="24" height="21" rx="5" fill="#0f3b82"></rect><rect x="22" y="12" width="10" height="11" rx="3" fill="#14b8a6"></rect><path d="M6 14h12M6 18h12M6 22h8" stroke="#fff" stroke-width="2" stroke-linecap="round"></path><path d="M9 5l3-3 3 3" stroke="#fbbf24" stroke-width="2" fill="none" stroke-linecap="round"></path></svg><span>Lex<em>i</em></span></span>
+<span class="lx-tabs"><span class="on">Séquences</span><span>Défi</span></span>
+</div>
+<div class="lx-body">
+<div class="lx-tt"><h4>De mí a ti</h4><span class="lx-badge"><i></i>3ème · 256 mots</span></div>
+<div class="lx-seg"><span>Apprendre</span><span class="on">Cartes</span><span>Me tester</span></div>
+<div class="lx-panel">
+<div class="lx-cnt"><span>76 / 256 acquises</span><span>77 / 256 acquises</span></div>
+<div class="lx-bar"><i></i></div>
+<div class="lx-stage"><div class="lx-card"><div class="lx-in">
+<div class="lx-face"><small>ESPAGNOL</small><b>la amistad</b></div>
+<div class="lx-face lx-back"><small>FRANÇAIS</small><b>l'amitié</b></div>
+</div></div></div>
+<div class="lx-btns"><span class="lx-btn lx-re">À revoir</span><span class="lx-btn lx-ok">Je sais</span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="card-body">
+<div class="card-meta mono"><span>LAB-09</span><span>Site web · vocabulaire</span></div>
+<h3 class="card-name">Lexi</h3>
+<p class="card-desc">Le vocabulaire de chaque séquence, pour le mémoriser : chercher un mot, l'apprendre avec des cartes mémoire, puis se tester. Les mots acquis restent sur l'appareil de l'élève.</p>
+<div class="card-go"><span>Ouvrir le projet</span><span class="go-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></div>
+</div>
+</a>
+
+<a class="card s7 rv" href="https://github.com/lucaslecoadoupro/corrigepro" target="_blank" rel="noopener">
+<div class="vis" aria-hidden="true">
+<div class="win cgw">
+<div class="chrome"><span class="lts"><i></i><i></i><i></i></span><span>CorrigePro</span></div>
+<div class="cg-app">
+<div class="cg-side"><svg width="26" height="30" viewBox="0 0 30 34"><path d="M15 1 28 6v11c0 8-6 13-13 16C8 30 2 25 2 17V6z" fill="#0d1224" stroke="#c9a54a" stroke-width="1.5"></path><rect x="9" y="11" width="12" height="14" rx="1.5" fill="#fff"></rect><path d="m11.5 18 2.5 2.5 4.5-5" stroke="#dc2626" stroke-width="1.8" fill="none" stroke-linecap="round"></path></svg><i></i><i></i><i></i><i class="on"></i><i></i></div>
+<div>
+<div class="cg-top"><span class="cg-back">Copies</span><span class="cg-tl"><b>Expression écrite — Mi ciudad ideal</b><small>3e B · 0/24 corrigées · /20</small></span><span class="cg-stu"><span>LB</span>BERNARD Léa</span></div>
+<div class="cg-tools"><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><b style="background: #e03131; box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px #e03131"></b><b style="background: #16a34a"></b><b style="background: #1c7ed6"></b><b style="background: #f08c00"></b></div>
+<div class="cg-main">
+<div class="cg-desk"><div class="cg-paper">
+<div class="cg-hd"><span>Léa BERNARD</span><span>3e B</span></div>
+<div class="cg-ttl">Mi ciudad ideal</div>
+<div class="cg-l">En mi ciudad ideal hay muchos parques y</div>
+<div class="cg-l"><span class="cg-hl">zonas verdes.</span> No hay coches en el centro,</div>
+<div class="cg-l">la gente va en bici o a pie. Me gustaría</div>
+<div class="cg-l">que haya un gran mercado los sábados</div>
+<div class="cg-l"><span class="cg-x">✗</span>donde <span class="cg-err">se puede<svg class="cg-wave" viewBox="0 0 100 8" preserveAspectRatio="none"><path d="M0 4 Q4 0 8 4 T16 4 T24 4 T32 4 T40 4 T48 4 T56 4 T64 4 T72 4 T80 4 T88 4 T96 4 T104 4"></path></svg><span class="cg-fix">se pueda (subj.)</span></span> comprar frutas y verduras</div>
+<div class="cg-l">de la región. También quiero una</div>
+<div class="cg-l">biblioteca enorme y un cine al aire libre.</div>
+<span class="cg-stamp">¡Muy bien!</span>
+</div></div>
+<div class="cg-grid">
+<div class="cg-score"><div class="cg-num"><span>–</span><span>4</span><span>7,5</span><span>10,5</span></div><small>/20<br>Léa BERNARD</small></div>
+<div class="cg-sec">CONTENU</div>
+<div class="cg-cr c1"><b>Respect de la consigne<em>/ 4</em></b><small>Type de texte, longueur, étapes</small><div class="cg-pts"><span>0</span><span>1</span><span>2</span><span>3</span><span class="s1">4</span></div></div>
+<div class="cg-cr c2"><b>Cohérence et organisation<em>/ 4</em></b><small>Connecteurs, paragraphes</small><div class="cg-pts"><span>1</span><span>2</span><span>2,5</span><span>3</span><span class="s2">3,5</span><span>4</span></div></div>
+<div class="cg-sec">LANGUE</div>
+<div class="cg-cr c3"><b>Richesse du lexique<em>/ 4</em></b><small>Vocabulaire varié et précis</small><div class="cg-pts"><span>1</span><span>2</span><span>2,5</span><span class="s3">3</span><span>3,5</span><span>4</span></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="card-body">
+<div class="card-meta mono"><span>LAB-10</span><span>Logiciel desktop · Mac &amp; Windows</span></div>
+<h3 class="card-name">CorrigePro</h3>
+<p class="card-desc">La correction de copies numérisées, côte à côte avec la grille : annoter, noter au clic, valider et passer à la suivante. Et des grilles d'évaluation imprimables, deux par feuille. Le compagnon de ClassPro.</p>
+<div class="card-go"><span>Voir sur GitHub</span><span class="go-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></div>
+</div>
+</a>
 </div>
 
-<div class="soon-head rv"><h3>À venir</h3><span class="rule"></span><span class="mono"><span class="adot"></span>01 en préparation</span></div>
+<div class="soon-head rv"><h3>À venir</h3><span class="rule"></span><span class="mono"><span class="adot"></span>02 en préparation</span></div>
 <div class="bento">
 
-<div class="card teaser wide flip rv">
+<div class="card teaser s6 rv">
 <div class="tvis" aria-hidden="true">
 <span class="code">08</span>
 <div class="pk-blur" style="position: absolute; inset: 0"><svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice">
@@ -932,6 +1131,63 @@ Pincha un tema
 <div class="card-meta mono"><span>LAB-08</span><span>Nom de code : Mémorial</span></div>
 <h3 class="card-name">Faire vivre la mémoire</h3>
 <p class="card-desc">Un lieu de mémoire à explorer pas à pas. Une visite interactive pour que l'histoire ne reste pas dans les livres.</p>
+<div class="card-go"><span class="mono" style="color: var(--amber)">Révélation prochainement</span><span class="soon-bar"><i></i></span></div>
+</div>
+</div>
+<div class="card teaser s6 rv">
+<div class="tvis" aria-hidden="true">
+<span class="code">11</span>
+<div class="pk-blur" style="position: absolute; inset: 0"><svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice">
+<rect x="40" y="22" width="520" height="300" rx="16" fill="#0d1526" stroke="#2a3d5e" stroke-width="2"></rect>
+<circle cx="62" cy="40" r="4" fill="#3a4766"></circle><circle cx="76" cy="40" r="4" fill="#3a4766"></circle><circle cx="90" cy="40" r="4" fill="#3a4766"></circle>
+<path d="M42 56 H558" stroke="#22375a" stroke-width="1.5"></path>
+<rect x="54" y="70" width="96" height="236" rx="10" fill="#101d31"></rect>
+<rect x="64" y="82" width="62" height="8" rx="4" fill="#e9eef8" opacity=".75"></rect>
+<g fill="#93a0bb" opacity=".45"><rect x="64" y="104" width="74" height="6" rx="3"></rect><rect x="64" y="122" width="58" height="6" rx="3"></rect><rect x="64" y="140" width="68" height="6" rx="3"></rect><rect x="64" y="158" width="50" height="6" rx="3"></rect></g>
+<rect x="60" y="176" width="84" height="22" rx="7" fill="#1d3a4f"></rect><rect x="68" y="184" width="50" height="6" rx="3" fill="#2dd4b0"></rect>
+<g fill="none" stroke="#3a5a86" stroke-width="2">
+<path d="M262 120 C292 120 292 86 322 86"></path><path d="M262 120 C292 120 292 166 322 166"></path>
+<path d="M412 86 C432 86 432 70 452 70"></path><path d="M412 86 C432 86 432 118 452 118"></path><path d="M412 166 C432 166 432 194 452 194"></path>
+</g>
+<rect x="172" y="98" width="90" height="44" rx="10" fill="#14263f" stroke="#2dd4b0" stroke-width="2"></rect><rect x="184" y="110" width="50" height="7" rx="3.5" fill="#e9eef8" opacity=".8"></rect><rect x="184" y="124" width="64" height="5" rx="2.5" fill="#93a0bb" opacity=".5"></rect>
+<rect x="322" y="66" width="90" height="40" rx="10" fill="#14263f" stroke="#2c4368"></rect><rect x="334" y="78" width="46" height="6" rx="3" fill="#e9eef8" opacity=".7"></rect><rect x="334" y="90" width="60" height="5" rx="2.5" fill="#93a0bb" opacity=".45"></rect>
+<g class="pin"><rect x="322" y="146" width="90" height="40" rx="10" fill="#2a2416" stroke="#f5b54a" stroke-width="2"></rect><rect x="334" y="158" width="52" height="6" rx="3" fill="#f5b54a" opacity=".9"></rect><rect x="334" y="170" width="40" height="5" rx="2.5" fill="#f5b54a" opacity=".5"></rect></g>
+<rect x="452" y="54" width="92" height="32" rx="9" fill="#14263f" stroke="#2c4368"></rect><rect x="462" y="66" width="56" height="6" rx="3" fill="#93a0bb" opacity=".55"></rect>
+<rect x="452" y="102" width="92" height="32" rx="9" fill="#14263f" stroke="#2c4368"></rect><rect x="462" y="114" width="48" height="6" rx="3" fill="#93a0bb" opacity=".55"></rect>
+<rect x="452" y="178" width="92" height="32" rx="9" fill="#14263f" stroke="#2c4368"></rect><rect x="462" y="190" width="60" height="6" rx="3" fill="#93a0bb" opacity=".55"></rect>
+<rect x="172" y="236" width="372" height="58" rx="12" fill="#101d31"></rect>
+<rect x="186" y="250" width="40" height="30" rx="8" fill="#f2685a" opacity=".85"></rect><rect x="236" y="254" width="120" height="7" rx="3.5" fill="#e9eef8" opacity=".7"></rect><rect x="236" y="268" width="180" height="6" rx="3" fill="#93a0bb" opacity=".45"></rect>
+<rect x="460" y="250" width="70" height="30" rx="9" fill="#2dd4b0" opacity=".9"></rect>
+</svg></div>
+<div class="pk-sharp" style="position: absolute; inset: 0; animation-delay: -3.5s"><svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice">
+<rect x="40" y="22" width="520" height="300" rx="16" fill="#0d1526" stroke="#2a3d5e" stroke-width="2"></rect>
+<circle cx="62" cy="40" r="4" fill="#3a4766"></circle><circle cx="76" cy="40" r="4" fill="#3a4766"></circle><circle cx="90" cy="40" r="4" fill="#3a4766"></circle>
+<path d="M42 56 H558" stroke="#22375a" stroke-width="1.5"></path>
+<rect x="54" y="70" width="96" height="236" rx="10" fill="#101d31"></rect>
+<rect x="64" y="82" width="62" height="8" rx="4" fill="#e9eef8" opacity=".75"></rect>
+<g fill="#93a0bb" opacity=".45"><rect x="64" y="104" width="74" height="6" rx="3"></rect><rect x="64" y="122" width="58" height="6" rx="3"></rect><rect x="64" y="140" width="68" height="6" rx="3"></rect><rect x="64" y="158" width="50" height="6" rx="3"></rect></g>
+<rect x="60" y="176" width="84" height="22" rx="7" fill="#1d3a4f"></rect><rect x="68" y="184" width="50" height="6" rx="3" fill="#2dd4b0"></rect>
+<g fill="none" stroke="#3a5a86" stroke-width="2">
+<path d="M262 120 C292 120 292 86 322 86"></path><path d="M262 120 C292 120 292 166 322 166"></path>
+<path d="M412 86 C432 86 432 70 452 70"></path><path d="M412 86 C432 86 432 118 452 118"></path><path d="M412 166 C432 166 432 194 452 194"></path>
+</g>
+<rect x="172" y="98" width="90" height="44" rx="10" fill="#14263f" stroke="#2dd4b0" stroke-width="2"></rect><rect x="184" y="110" width="50" height="7" rx="3.5" fill="#e9eef8" opacity=".8"></rect><rect x="184" y="124" width="64" height="5" rx="2.5" fill="#93a0bb" opacity=".5"></rect>
+<rect x="322" y="66" width="90" height="40" rx="10" fill="#14263f" stroke="#2c4368"></rect><rect x="334" y="78" width="46" height="6" rx="3" fill="#e9eef8" opacity=".7"></rect><rect x="334" y="90" width="60" height="5" rx="2.5" fill="#93a0bb" opacity=".45"></rect>
+<g class="pin"><rect x="322" y="146" width="90" height="40" rx="10" fill="#2a2416" stroke="#f5b54a" stroke-width="2"></rect><rect x="334" y="158" width="52" height="6" rx="3" fill="#f5b54a" opacity=".9"></rect><rect x="334" y="170" width="40" height="5" rx="2.5" fill="#f5b54a" opacity=".5"></rect></g>
+<rect x="452" y="54" width="92" height="32" rx="9" fill="#14263f" stroke="#2c4368"></rect><rect x="462" y="66" width="56" height="6" rx="3" fill="#93a0bb" opacity=".55"></rect>
+<rect x="452" y="102" width="92" height="32" rx="9" fill="#14263f" stroke="#2c4368"></rect><rect x="462" y="114" width="48" height="6" rx="3" fill="#93a0bb" opacity=".55"></rect>
+<rect x="452" y="178" width="92" height="32" rx="9" fill="#14263f" stroke="#2c4368"></rect><rect x="462" y="190" width="60" height="6" rx="3" fill="#93a0bb" opacity=".55"></rect>
+<rect x="172" y="236" width="372" height="58" rx="12" fill="#101d31"></rect>
+<rect x="186" y="250" width="40" height="30" rx="8" fill="#f2685a" opacity=".85"></rect><rect x="236" y="254" width="120" height="7" rx="3.5" fill="#e9eef8" opacity=".7"></rect><rect x="236" y="268" width="180" height="6" rx="3" fill="#93a0bb" opacity=".45"></rect>
+<rect x="460" y="250" width="70" height="30" rx="9" fill="#2dd4b0" opacity=".9"></rect>
+</svg></div>
+<span class="slit" style="animation-delay: -3.5s"></span>
+<span class="lock mono"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Accès bientôt</span>
+</div>
+<div class="card-body">
+<div class="card-meta mono"><span>LAB-11</span><span>Nom de code : StoryLab</span></div>
+<h3 class="card-name">Les coulisses de Déclic</h3>
+<p class="card-desc">Un logiciel à installer sur son ordinateur pour imaginer et construire les histoires de Déclic : scènes, messages, choix et embranchements.</p>
 <div class="card-go"><span class="mono" style="color: var(--amber)">Révélation prochainement</span><span class="soon-bar"><i></i></span></div>
 </div>
 </div>
@@ -970,11 +1226,16 @@ Pincha un tema
 <p class="sec-note">De la séquence pédagogique à la mise en ligne, je couvre toute la chaîne.</p>
 </div>
 <div class="skills">
-<div class="sk rv"><span class="mono">/01</span><h3>Pédagogie</h3><div class="tags"><span class="tag">Didactique de l'espagnol</span><span class="tag">Oral</span><span class="tag">Grammaire</span><span class="tag">EVARS</span></div><svg class="sk-ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></div>
-<div class="sk rv"><span class="mono">/02</span><h3>Développement web</h3><div class="tags"><span class="tag">Next.js</span><span class="tag">Tailwind</span><span class="tag">Prisma</span><span class="tag">HTML · CSS · JS</span></div><svg class="sk-ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></div>
-<div class="sk rv"><span class="mono">/03</span><h3>Données &amp; mise en ligne</h3><div class="tags"><span class="tag">Vercel</span><span class="tag">GitHub Pages</span><span class="tag">Turso</span><span class="tag">Supabase</span></div><svg class="sk-ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></div>
-<div class="sk rv"><span class="mono">/04</span><h3>Applications desktop</h3><div class="tags"><span class="tag">ClassPro</span><span class="tag">Outils autonomes</span></div><svg class="sk-ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></div>
-<div class="sk rv"><span class="mono">/05</span><h3>Design d'interface</h3><div class="tags"><span class="tag">UI</span><span class="tag">Identité visuelle</span><span class="tag">Animation</span></div><svg class="sk-ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></div>
+<details class="skd rv"><summary class="sk"><span class="mono">/01</span><h3>Pédagogie</h3><div class="tags"><span class="tag">Didactique de l'espagnol</span><span class="tag">Oral</span><span class="tag">Vocabulaire</span><span class="tag">Grammaire</span><span class="tag">EVARS</span></div><svg class="sk-ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<div class="sk-body"><p>Chaque outil part d'une situation de classe bien réelle : <strong>oser prendre la parole</strong>, retenir le vocabulaire d'une séquence, maîtriser les temps, analyser une image, parler des relations et du numérique.</p><div class="sk-proj"><span class="mono">Dans mes projets</span><div class="sk-links"><a href="https://lucaslecoadoupro.github.io/oralisimo/" target="_blank" rel="noopener">Oralísimo<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/lexi/#/" target="_blank" rel="noopener">Lexi<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/conju/#/" target="_blank" rel="noopener">Conju<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/focus/" target="_blank" rel="noopener">Focus<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/declic/" target="_blank" rel="noopener">Déclic<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div></div></div></details>
+<details class="skd rv"><summary class="sk"><span class="mono">/02</span><h3>Développement web</h3><div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Tailwind</span><span class="tag">Prisma</span><span class="tag">HTML · CSS · JS</span></div><svg class="sk-ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<div class="sk-body"><p>Des sites et des web apps qui s'ouvrent dans le navigateur, sans rien installer. Du simple fichier HTML jusqu'à Next.js, en passant par une <strong>application mobile installable qui marche hors-ligne</strong>.</p><div class="sk-proj"><span class="mono">Dans mes projets</span><div class="sk-links"><a href="https://laaula1enclase.vercel.app/" target="_blank" rel="noopener">La aula 1 en casa<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/Lumo/" target="_blank" rel="noopener">Lumo<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/conju/#/" target="_blank" rel="noopener">Conju<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/focus/" target="_blank" rel="noopener">Focus<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/lexi/#/" target="_blank" rel="noopener">Lexi<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div></div></div></details>
+<details class="skd rv"><summary class="sk"><span class="mono">/03</span><h3>Données &amp; mise en ligne</h3><div class="tags"><span class="tag">Vercel</span><span class="tag">GitHub Pages</span><span class="tag">Turso</span><span class="tag">Supabase</span></div><svg class="sk-ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<div class="sk-body"><p>Les données restent chez l'utilisateur dès que c'est possible : <strong>aucun compte, aucun serveur</strong>. Une base en ligne quand il faut partager, un espace enseignant qui publie en un clic, et des mises en ligne automatiques.</p><div class="sk-proj"><span class="mono">Dans mes projets</span><div class="sk-links"><a href="https://lucaslecoadoupro.github.io/Lumo/" target="_blank" rel="noopener">Lumo<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://laaula1enclase.vercel.app/" target="_blank" rel="noopener">La aula 1 en casa<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/lexi/#/" target="_blank" rel="noopener">Lexi<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/conju/#/" target="_blank" rel="noopener">Conju<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div></div></div></details>
+<details class="skd rv"><summary class="sk"><span class="mono">/04</span><h3>Applications desktop</h3><div class="tags"><span class="tag">Electron</span><span class="tag">Mac &amp; Windows</span><span class="tag">100 % local</span></div><svg class="sk-ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<div class="sk-body"><p>Des logiciels à installer sur Mac et Windows, <strong>gratuits et sans inscription</strong>, qui travaillent hors ligne avec les données rangées sur l'ordinateur de l'enseignant.</p><div class="sk-proj"><span class="mono">Dans mes projets</span><div class="sk-links"><a href="https://lucaslecoadoupro.github.io/classpro-desktop/" target="_blank" rel="noopener">ClassPro<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://github.com/lucaslecoadoupro/corrigepro" target="_blank" rel="noopener">CorrigePro<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><span>StoryLab · bientôt</span></div></div></div></details>
+<details class="skd rv"><summary class="sk"><span class="mono">/05</span><h3>Design d'interface</h3><div class="tags"><span class="tag">UI</span><span class="tag">Identité visuelle</span><span class="tag">Animation</span></div><svg class="sk-ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<div class="sk-body"><p>Une identité propre à chaque outil, pensée pour son public : des écrans clairs et rassurants pour les élèves, des animations qui guident sans distraire, et <strong>le même soin du détail partout</strong>.</p><div class="sk-proj"><span class="mono">Dans mes projets</span><div class="sk-links"><a href="https://lucaslecoadoupro.github.io/Lumo/" target="_blank" rel="noopener">Lumo<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/declic/" target="_blank" rel="noopener">Déclic<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/oralisimo/" target="_blank" rel="noopener">Oralísimo<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://lucaslecoadoupro.github.io/lexi/#/" target="_blank" rel="noopener">Lexi<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div></div></div></details>
 </div>
 </div>
 </section>
