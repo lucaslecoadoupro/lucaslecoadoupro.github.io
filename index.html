@@ -305,6 +305,60 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#2a3a5e #060a14
 .de-t1{left:110px;top:150px}.de-t2{left:560px;top:300px;animation-delay:-3s}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 
+/* Huella */
+.huw{background:#141a22;color:#f1f3f6;font-family:Inter,Manrope,sans-serif}
+.huw .chrome{background:#0e131a;border-bottom:1px solid rgba(255,255,255,.08)}
+.huw .uri{background:#1b2330;color:#a3adbb}
+.hu-scene{position:relative;height:598px;background:linear-gradient(180deg,#1f2a38 0%,#18202b 46%,#141a22 100%)}
+.hu-scene > svg{position:absolute;inset:0;width:100%;height:100%}
+.hu-pin{animation:huPin 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+@keyframes huPin{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hu-top{position:absolute;left:24px;width:840px;top:18px;display:flex;align-items:center;justify-content:space-between}
+.hu-brand small{display:block;font:600 11px/1.4 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#e0b36a}
+.hu-brand b{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.hu-pill{padding:7px 14px;border-radius:999px;background:rgba(27,35,48,.85);border:1px solid rgba(255,255,255,.12);font-size:13px;color:#a3adbb}
+.hu-pill b{color:#e0b36a}
+.hu-mis{position:absolute;left:24px;top:84px;width:430px;padding:18px 20px;border-radius:20px;background:rgba(27,35,48,.86);border:1px solid rgba(255,255,255,.1);box-shadow:0 24px 60px -20px rgba(0,0,0,.6)}
+.hu-mis small{display:block;font:600 11px/1.4 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#e0b36a;margin-bottom:6px}
+.hu-mis h5{margin:0 0 6px;font-size:21px;font-weight:800;letter-spacing:-.02em}
+.hu-mis p{margin:0 0 14px;font-size:14px;line-height:1.5;color:#a3adbb}
+.hu-btns{display:flex;gap:10px}
+.hu-btns span{padding:9px 14px;border-radius:12px;font-size:13.5px;font-weight:700;border:1px solid rgba(255,255,255,.16)}
+.hu-btns .go{border:0;color:#24160a;background:linear-gradient(135deg,#e8c07a,#c7793f)}
+.hu-era{position:absolute;left:24px;top:350px;display:flex;gap:6px;padding:6px;border-radius:16px;background:rgba(27,35,48,.86);border:1px solid rgba(255,255,255,.1)}
+.hu-era span{position:relative;z-index:1;width:96px;padding:9px 0;text-align:center;font-size:13.5px;font-weight:700;color:#a3adbb}
+.hu-era i{position:absolute;left:6px;top:6px;width:96px;height:calc(100% - 12px);border-radius:11px;background:linear-gradient(135deg,#e8c07a,#c7793f);animation:huEra 10s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes huEra{0%,18%{transform:translateX(0)}22%,38%{transform:translateX(102px)}42%,58%{transform:translateX(204px)}62%,78%{transform:translateX(306px)}82%,96%{transform:translateX(408px)}100%{transform:translateX(0)}}
+
+/* Dropi */
+.drw{background:#f7fafd;color:#22324f;font-family:Lexend,Manrope,sans-serif}
+.drw .chrome{background:#e9eff7;border-bottom:1px solid #dce7f2}
+.drw .uri{background:#fff;color:#5a6a86}
+.dr-head{display:flex;align-items:center;gap:10px;padding:0 44px;height:56px;border-bottom:1px solid #dce7f2;background:#fbfdff;font-weight:700;font-size:25px;color:#0f3b82;letter-spacing:-.03em}
+.dr-head .o{display:inline-block;width:15px;height:15px;border:3.5px solid #0f3b82;border-radius:50%;margin:0 1px;vertical-align:-1px;background:radial-gradient(circle closest-side,#14b8a6 0 62%,transparent 68%)}
+.dr-body{display:grid;grid-template-columns:430px 380px;gap:26px;padding:20px 44px}
+.dr-form{background:#fff;border:1px solid #dce7f2;border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:10px;box-shadow:0 8px 24px rgba(15,59,130,.08)}
+.dr-form h4{margin:0 0 2px;font-size:24px;font-weight:700;color:#0f3b82;letter-spacing:-.02em}
+.dr-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dr-f{font-size:12px;font-weight:500;color:#0f3b82}
+.dr-f div{margin-top:4px;height:38px;border:1.5px solid #dce7f2;border-radius:10px;display:flex;align-items:center;padding:0 12px;font-size:14px;color:#22324f;font-weight:400}
+.dr-seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#eef6fc;padding:4px;border-radius:11px;font-size:13px;font-weight:600;color:#5a6a86;text-align:center}
+.dr-seg span{padding:7px;border-radius:8px}.dr-seg .on{background:#fff;color:#0f3b82;box-shadow:0 1px 3px rgba(15,59,130,.15)}
+.dr-file{display:flex;align-items:center;gap:10px;border:1.5px solid #dce7f2;border-radius:12px;padding:9px 12px;font-size:13.5px;font-weight:600;color:#0f3b82}
+.dr-file small{margin-left:auto;color:#5a6a86;font-weight:400}
+.dr-name{background:#eef6fc;border-radius:10px;padding:8px 12px;font:600 13.5px "JetBrains Mono",monospace;color:#0f3b82}
+.dr-bar{height:7px;border-radius:7px;background:#eef6fc;overflow:hidden}
+.dr-bar i{display:block;height:100%;background:#14b8a6;transform-origin:left;animation:drBar 8s ease-in-out infinite}
+@keyframes drBar{0%,10%{transform:scaleX(0)}40%,100%{transform:scaleX(1)}}
+.dr-send{height:42px;border-radius:10px;background:#0f3b82;color:#fff;display:grid;place-items:center;font-size:14.5px;font-weight:600}
+.dr-cloud{background:#fff;border:1px solid #dce7f2;border-radius:18px;padding:16px 18px;align-self:start}
+.dr-cloud h5{margin:0 0 12px;display:flex;align-items:center;gap:8px;font-size:15px;color:#0f3b82}
+.dr-it{display:flex;align-items:center;gap:10px;height:42px;padding:0 10px;border-radius:10px;font:500 13px "JetBrains Mono",monospace;color:#22324f}
+.dr-it i{width:22px;height:26px;border-radius:4px;background:#dce7f2;flex:none}
+.dr-it.pdf i{background:#ff7f6e}.dr-it.aud i{background:#fbbf24}.dr-it.vid i{background:#0f3b82}
+.dr-it.new{animation:drNew 8s ease-in-out infinite}
+@keyframes drNew{0%,42%{opacity:0;transform:translateY(-8px);background:transparent}48%,60%{opacity:1;transform:none;background:#e8f4fb}70%,100%{opacity:1;transform:none;background:transparent}}
+
 /* Lexi */
 .lxw{background:#f7fafd;color:#22324f;font-family:Manrope,sans-serif}
 .lxw .chrome{background:#e9eff7;border-bottom:1px solid #dce7f2}
@@ -654,7 +708,7 @@ html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#2a3a5e #060a14
 <div class="wrap">
 <div class="hero-grid">
 <div>
-<div class="status mono fade" style="animation-delay: .05s"><span class="dot"></span>Laboratoire ouvert — 9 projets en ligne</div>
+<div class="status mono fade" style="animation-delay: .05s"><span class="dot"></span>Laboratoire ouvert — 11 projets en ligne</div>
 <h1 class="title disp" aria-label="LLC Lab'">
 <span class="row row1"><span class="ch">L</span><span class="ch">L</span><span class="ch">C</span></span>
 <span class="row row2 outline"><span class="lab"><span class="ch">L</span><span class="ch">A</span><span class="ch">B</span><span class="sweep" aria-hidden="true"><span>L</span><span>A</span><span>B</span></span><span class="beam"></span></span><span class="ch tick">'</span></span>
@@ -678,9 +732,9 @@ pour faire classe autrement.</p>
 <div class="ln" style="animation-delay: 1.2s"><span>&gt; fondateur</span><b>Lucas · prof d'espagnol</b></div>
 <div class="ln" style="animation-delay: 1.4s"><span>&gt; langues</span><b>español · français</b></div>
 <div class="ln" style="animation-delay: 1.6s"><span>&gt; déploiement</span><b>GitHub Pages · Vercel</b></div>
-<div class="ln" style="animation-delay: 1.8s"><span>&gt; projets</span><b class="ok">9 / 9 en ligne</b></div>
+<div class="ln" style="animation-delay: 1.8s"><span>&gt; projets</span><b class="ok">11 / 11 en ligne</b></div>
 <div class="meter"><i></i></div>
-<div class="ln" style="animation-delay: 2.6s; margin-top: 10px"><span>&gt; à venir <span class="caret"></span></span><b>2 projets en préparation</b></div>
+<div class="ln" style="animation-delay: 2.6s; margin-top: 10px"><span>&gt; à venir <span class="caret"></span></span><b>1 projet en préparation</b></div>
 </div>
 </div>
 </div>
@@ -689,8 +743,8 @@ pour faire classe autrement.</p>
 
 <div class="band" aria-hidden="true">
 <div class="band-track">
-<div class="band-item"><span>ClassPro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Oralísimo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>La aula 1 en casa</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Conju</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Focus</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Déclic</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Lumo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Lexi</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>CorrigePro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg></div>
-<div class="band-item"><span>ClassPro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Oralísimo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>La aula 1 en casa</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Conju</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Focus</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Déclic</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Lumo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Lexi</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>CorrigePro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg></div>
+<div class="band-item"><span>ClassPro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Oralísimo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>La aula 1 en casa</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Conju</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Focus</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Déclic</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Lumo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Lexi</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>CorrigePro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Huella</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Dropi</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg></div>
+<div class="band-item"><span>ClassPro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Oralísimo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>La aula 1 en casa</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Conju</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Focus</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Déclic</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Lumo</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Lexi</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>CorrigePro</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span class="o">Huella</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span>Dropi</span><svg class="star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg></div>
 </div>
 </div>
 
@@ -698,7 +752,7 @@ pour faire classe autrement.</p>
 <div class="wrap">
 <div class="sec-head rv">
 <div>
-<div class="mono label">Index — 09 projets</div>
+<div class="mono label">Index — 11 projets</div>
 <h2 class="sec-title disp">Les projets</h2>
 </div>
 <p class="sec-note">Chaque outil est né d'un besoin concret en classe. Tous sont en ligne et utilisables dès maintenant.</p>
@@ -1092,49 +1146,72 @@ Pincha un tema
 <div class="card-go"><span>Voir sur GitHub</span><span class="go-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></div>
 </div>
 </a>
+
+<a class="card s6 rv" href="https://lucaslecoadoupro.github.io/huella/" target="_blank" rel="noopener">
+<div class="vis" aria-hidden="true">
+<div class="win huw">
+<div class="chrome"><span class="lts"><i></i><i></i><i></i></span><span class="uri">lucaslecoadoupro.github.io/huella</span></div>
+<div class="hu-scene">
+<svg viewBox="0 0 1000 598" preserveAspectRatio="xMidYMid slice"><path d="M0 330 H1000" stroke="#2a3646" stroke-width="2"></path><path d="M120 598 L560 330 L1000 598 Z" fill="#1b2430"></path>
+<g fill="#3a4556"><rect x="560" y="420" width="56" height="140" rx="4"></rect><rect x="636" y="392" width="46" height="112" rx="4"></rect><rect x="700" y="372" width="36" height="86" rx="3"></rect><rect x="752" y="358" width="27" height="62" rx="3"></rect><rect x="792" y="348" width="19" height="44" rx="2"></rect></g>
+<g fill="#4a5568"><rect x="950" y="420" width="56" height="140" rx="4"></rect><rect x="880" y="392" width="46" height="112" rx="4"></rect><rect x="842" y="372" width="36" height="86" rx="3"></rect><rect x="818" y="358" width="27" height="62" rx="3"></rect></g>
+<g class="hu-pin"><path d="M716 300c0-16 13-28 28-28s28 12 28 28c0 20-28 42-28 42s-28-22-28-42z" fill="#e0b36a"></path><circle cx="744" cy="300" r="10" fill="#141a22"></circle></g>
+<g stroke="#5b6678" stroke-width="2" opacity=".7"><path d="M470 598 L700 340"></path><path d="M500 598 L712 340" stroke-dasharray="4 10"></path></g></svg>
+<div class="hu-top"><span class="hu-brand"><small>Épisode 1 · Avant la visite</small><b>Huella</b></span><span class="hu-pill">Dossier <b>3 / 6</b> pièces</span></div>
+<div class="hu-mis"><small>Mission 4 · La baraque témoin</small><h5>Retrouve la pièce à la bonne époque</h5><p>Un document daté de 1941 parle d'une baraque restée debout. Cherche-la dans la maquette.</p><div class="hu-btns"><span>Indice</span><span class="go">M'y conduire</span></div></div>
+<div class="hu-era"><i></i><span>1941</span><span>1942</span><span>1944–48</span><span>1962</span><span>Aujourd'hui</span></div>
 </div>
-
-<div class="soon-head rv"><h3>À venir</h3><span class="rule"></span><span class="mono"><span class="adot"></span>02 en préparation</span></div>
-<div class="bento">
-
-<div class="card teaser s6 rv">
-<div class="tvis" aria-hidden="true">
-<span class="code">08</span>
-<div class="pk-blur" style="position: absolute; inset: 0"><svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice">
-<rect x="70" y="26" width="460" height="290" rx="18" fill="#0d1526" stroke="#2a3d5e" stroke-width="2"></rect>
-<rect x="92" y="44" width="90" height="9" rx="4.5" fill="#e9eef8" opacity=".8"></rect><rect x="440" y="42" width="70" height="14" rx="7" fill="#1c2b45"></rect>
-<path d="M72 150 H528" stroke="#22375a" stroke-width="1.5"></path>
-<path d="M72 314 L300 150 L528 314 Z" fill="#111d33"></path>
-<g fill="#6b7890"><rect x="112" y="210" width="34" height="84" rx="3"></rect><rect x="160" y="192" width="28" height="68" rx="3"></rect><rect x="200" y="178" width="22" height="52" rx="2"></rect><rect x="232" y="168" width="16" height="38" rx="2"></rect><rect x="256" y="160" width="11" height="26" rx="2"></rect></g>
-<g fill="#58647a"><rect x="454" y="210" width="34" height="84" rx="3"></rect><rect x="412" y="192" width="28" height="68" rx="3"></rect><rect x="378" y="178" width="22" height="52" rx="2"></rect><rect x="352" y="168" width="16" height="38" rx="2"></rect><rect x="333" y="160" width="11" height="26" rx="2"></rect></g>
-<g fill="#8b97ad" opacity=".9"><rect x="120" y="222" width="18" height="3" rx="1.5"></rect><rect x="462" y="222" width="18" height="3" rx="1.5"></rect></g>
-<g class="pin"><path d="M200 128c0-10 8-17 17-17s17 7 17 17c0 12-17 26-17 26s-17-14-17-26z" fill="#f5b54a"></path><circle cx="217" cy="128" r="6" fill="#0d1526"></circle></g>
-<rect x="244" y="92" width="150" height="62" rx="12" fill="#16243d" stroke="#2c4368"></rect><rect x="256" y="104" width="38" height="38" rx="8" fill="#2a3a58"></rect><rect x="304" y="108" width="74" height="8" rx="4" fill="#e9eef8" opacity=".8"></rect><rect x="304" y="124" width="60" height="6" rx="3" fill="#93a0bb" opacity=".5"></rect>
-<rect x="150" y="282" width="300" height="4" rx="2" fill="#22375a"></rect><rect x="150" y="282" width="120" height="4" rx="2" fill="#f5b54a"></rect><circle cx="270" cy="284" r="7" fill="#f5b54a"></circle>
-</svg></div>
-<div class="pk-sharp" style="position: absolute; inset: 0"><svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice">
-<rect x="70" y="26" width="460" height="290" rx="18" fill="#0d1526" stroke="#2a3d5e" stroke-width="2"></rect>
-<rect x="92" y="44" width="90" height="9" rx="4.5" fill="#e9eef8" opacity=".8"></rect><rect x="440" y="42" width="70" height="14" rx="7" fill="#1c2b45"></rect>
-<path d="M72 150 H528" stroke="#22375a" stroke-width="1.5"></path>
-<path d="M72 314 L300 150 L528 314 Z" fill="#111d33"></path>
-<g fill="#6b7890"><rect x="112" y="210" width="34" height="84" rx="3"></rect><rect x="160" y="192" width="28" height="68" rx="3"></rect><rect x="200" y="178" width="22" height="52" rx="2"></rect><rect x="232" y="168" width="16" height="38" rx="2"></rect><rect x="256" y="160" width="11" height="26" rx="2"></rect></g>
-<g fill="#58647a"><rect x="454" y="210" width="34" height="84" rx="3"></rect><rect x="412" y="192" width="28" height="68" rx="3"></rect><rect x="378" y="178" width="22" height="52" rx="2"></rect><rect x="352" y="168" width="16" height="38" rx="2"></rect><rect x="333" y="160" width="11" height="26" rx="2"></rect></g>
-<g fill="#8b97ad" opacity=".9"><rect x="120" y="222" width="18" height="3" rx="1.5"></rect><rect x="462" y="222" width="18" height="3" rx="1.5"></rect></g>
-<g class="pin"><path d="M200 128c0-10 8-17 17-17s17 7 17 17c0 12-17 26-17 26s-17-14-17-26z" fill="#f5b54a"></path><circle cx="217" cy="128" r="6" fill="#0d1526"></circle></g>
-<rect x="244" y="92" width="150" height="62" rx="12" fill="#16243d" stroke="#2c4368"></rect><rect x="256" y="104" width="38" height="38" rx="8" fill="#2a3a58"></rect><rect x="304" y="108" width="74" height="8" rx="4" fill="#e9eef8" opacity=".8"></rect><rect x="304" y="124" width="60" height="6" rx="3" fill="#93a0bb" opacity=".5"></rect>
-<rect x="150" y="282" width="300" height="4" rx="2" fill="#22375a"></rect><rect x="150" y="282" width="120" height="4" rx="2" fill="#f5b54a"></rect><circle cx="270" cy="284" r="7" fill="#f5b54a"></circle>
-</svg></div>
-<span class="slit"></span>
-<span class="lock mono"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Accès bientôt</span>
+</div>
 </div>
 <div class="card-body">
-<div class="card-meta mono"><span>LAB-08</span><span>Nom de code : Mémorial</span></div>
-<h3 class="card-name">Faire vivre la mémoire</h3>
-<p class="card-desc">Un lieu de mémoire à explorer pas à pas. Une visite interactive pour que l'histoire ne reste pas dans les livres.</p>
-<div class="card-go"><span class="mono" style="color: var(--amber)">Révélation prochainement</span><span class="soon-bar"><i></i></span></div>
+<div class="card-meta mono"><span>LAB-08</span><span>Jeu d'enquête 3D · PWA</span></div>
+<h3 class="card-name">Huella</h3>
+<p class="card-desc">Une enquête dans la maquette 3D du camp de Rivesaltes, pour les élèves de 3e : un épisode avant la visite du Mémorial, un après. Retrouver les traces à la bonne époque, puis raconter en espagnol.</p>
+<div class="card-go"><span>Ouvrir le projet</span><span class="go-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></div>
+</div>
+</a>
+
+<a class="card s6 rv" href="https://lucaslecoadoupro.github.io/dropi/" target="_blank" rel="noopener">
+<div class="vis" aria-hidden="true">
+<div class="win drw">
+<div class="chrome"><span class="lts"><i></i><i></i><i></i></span><span class="uri">lucaslecoadoupro.github.io/dropi</span></div>
+<div class="dr-head"><svg width="34" height="34" viewBox="0 0 48 48"><g fill="none" stroke="#14B8A6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14V8a4 4 0 0 1 4-4h6"/><path d="M34 4h6a4 4 0 0 1 4 4v6"/><path d="M44 34v6a4 4 0 0 1-4 4h-6"/><path d="M14 44H8a4 4 0 0 1-4-4v-6"/></g><rect x="11" y="26" width="26" height="12" rx="3" fill="#E8F4FB" stroke="#CFE3F2"/><path d="M11 29h8l2 3h6l2-3h8" fill="none" stroke="#0F3B82" stroke-width="2.4" stroke-linejoin="round"/><path d="M24 10v13m-5-5 5 5 5-5" fill="none" stroke="#0F3B82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="13" r="2.6" fill="#FBBF24"/></svg><span>Dr<span class="o"></span>pi</span></div>
+<div class="dr-body">
+<div class="dr-form">
+<h4>Dépose ton travail</h4>
+<div class="dr-f">Ta classe<div>3A</div></div>
+<div class="dr-row"><div class="dr-f">Nom<div>Dupont</div></div><div class="dr-f">Prénom<div>Léa</div></div></div>
+<div class="dr-seg"><span class="on">Un fichier</span><span>M'enregistrer</span></div>
+<div class="dr-file">expression-ecrite.pdf<small>1,2 Mo</small></div>
+<div class="dr-name">dupont.lea.3a.pdf</div>
+<div class="dr-bar"><i></i></div>
+<div class="dr-send">Envoyer à mon professeur</div>
+</div>
+<div class="dr-cloud">
+<h5><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14b8a6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6 9.5 4.25 4.25 0 0 0 7 18z"/></svg>Nuage · Dropi 3A</h5>
+<div class="dr-it pdf new"><i></i>dupont.lea.3a.pdf</div>
+<div class="dr-it aud"><i></i>martin.jose.3a.m4a</div>
+<div class="dr-it pdf"><i></i>garcia.ines.3a.pdf</div>
+<div class="dr-it vid"><i></i>bernard.tom.3a.mp4</div>
+<div class="dr-it pdf"><i></i>garcia.ines.3a-2.pdf</div>
 </div>
 </div>
-<div class="card teaser s6 rv">
+</div>
+</div>
+<div class="card-body">
+<div class="card-meta mono"><span>LAB-12</span><span>Site web · dépôt de travaux</span></div>
+<h3 class="card-name">Dropi</h3>
+<p class="card-desc">Les élèves déposent leurs travaux depuis un téléphone ou un ordinateur : un fichier, une vidéo ou un enregistrement de leur voix. Tout arrive dans le Nuage de la classe, rangé à leur nom.</p>
+<div class="card-go"><span>Ouvrir le projet</span><span class="go-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></div>
+</div>
+</a>
+
+</div>
+
+<div class="soon-head rv"><h3>À venir</h3><span class="rule"></span><span class="mono"><span class="adot"></span>01 en préparation</span></div>
+<div class="bento">
+
+<div class="card teaser wide flip rv">
 <div class="tvis" aria-hidden="true">
 <span class="code">11</span>
 <div class="pk-blur" style="position: absolute; inset: 0"><svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice">
